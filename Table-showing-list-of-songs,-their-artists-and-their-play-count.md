@@ -1,8 +1,8 @@
 # Table showing list of songs, their artists and their play count
-| Number       | Name of Song     | Artist        | Play count
-| :---         |     :---:        |          ---: |   ---:
-| 1            | Ehnna Sohna      | Arjit Singh   | 5
-| 2            | 295              | Sidhu         | 8
+| Number       | Name of Song     | Artist        | Play count 
+| :---         |     :---:        |          ---: |   ---:    
+| 1            | Ehnna Sohna      | Arjit Singh   | 5            
+| 2            | 295              | Sidhu         | 8        
 | 3            | lala             | Eminem        | 12
 | 4            | Amplifier        | Imran Khan    | 3
 | 5            | Shape of you     | ED Sheeran    | 6
