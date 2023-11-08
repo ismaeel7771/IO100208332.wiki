@@ -1,5 +1,5 @@
 # Testing the playlist program 
-Test Number 1 - Add Song to the playlist and show the evidence of the code to add a new song to the playlist and the evidence showing that the song is successfully added to the playlist. Show the evidences below.
+# Test Number 1 - Add Song to the playlist and show the evidence of the code to add a new song to the playlist and the evidence showing that the song is successfully added to the playlist. Show the evidences below.
 
 Evidence showing the code to add a new song to the playlist:
 
@@ -14,7 +14,8 @@ Evidence showing that the song has successfully added to the playlist:
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/18d6e7f2-dfea-47e6-91cb-cd7be1621ce8)
 
 
-Test Number 2 - Remove the second song from the playlist and show the evidence of the code to remove a song from the playlist and show the evidence showing the list of the songs which sare in the playlist and the list of the songs in the playlist once the song has been removed.
+
+# Test Number 2 - Remove the second song from the playlist and show the evidence of the code to remove a song from the playlist and show the evidence showing the list of the songs which sare in the playlist and the list of the songs in the playlist once the song has been removed.
 
 Evidence showing the evidence of the code to remove the song from the playlist:
 
@@ -31,7 +32,7 @@ Evidence showing the second song is removed:
 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/d7704b5c-0e9b-4290-87f1-9cc105c92775)
 
-Test Number 3 - Display the songs in the playlist of songs with play count and provide evidence showing the playlist of songs with playlist and the code for displaying the playlist of songs with play count.
+# Test Number 3 - Display the songs in the playlist of songs with play count and provide evidence showing the playlist of songs with playlist and the code for displaying the playlist of songs with play count.
 
 Evidence showing the code for displaying the playlist of songs with play count:
 
@@ -45,7 +46,7 @@ Evidence showing the song playlist with their play count:
 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/e71e54a7-676c-4edc-b212-521fa182fcad)
 
-Test Number 4 - Display the list of songs with play count above 4 and show the picture of the code to display the list of songs with play count above 4 and show the picture showing that the code ha worked.
+# Test Number 4 - Display the list of songs with play count above 4 and show the picture of the code to display the list of songs with play count above 4 and show the picture showing that the code ha worked.
 
 Evidence of the code to display the list of songs with play count above 4:
 
