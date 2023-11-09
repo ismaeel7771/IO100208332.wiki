@@ -13,13 +13,15 @@ Evidence showing that the song has successfully added to the playlist:
  
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/18d6e7f2-dfea-47e6-91cb-cd7be1621ce8)
 
-
+To add a song to the playlist I ran the playlist codes and then once I ran the code and seen that there were loads of options that came up on the Screen. Option 1 was to add a new song from the playlist, option 2 was to remove a song from the playlist, option 3 was to display the list of songs with play counts, option 4 was to display songs with play count above 4 and option 5 was to quit. To add a new song to the playlist I pressed the option 1 
 
 # Test Number 2 - Remove the second song from the playlist and show the evidence of the code to remove a song from the playlist and show the evidence showing the list of the songs which sare in the playlist and the list of the songs in the playlist once the song has been removed.
 
 Evidence showing the evidence of the code to remove the song from the playlist:
 
-![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/3af690b4-d936-4a1f-a72b-325533f119d5)
+![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/442902e1-977c-4da8-b53c-595dc990c9a9)
+
+
 
 Evidence showing the list of songs in the playlist:
 
