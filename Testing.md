@@ -10,12 +10,11 @@ Evidence showing the code to add a new song to the playlist:
 
 Evidence showing that the song has successfully added to the playlist:
 
- 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/18d6e7f2-dfea-47e6-91cb-cd7be1621ce8)
 
-To add a song to the playlist I ran the playlist codes and then once I ran the code and seen that there were loads of options that came up on the Screen. Option 1 was to add a new song from the playlist, option 2 was to remove a song from the playlist, option 3 was to display the list of songs with play counts, option 4 was to display songs with play count above 4 and option 5 was to quit. To add a new song to the playlist I pressed the option 1 
+To add a song to the playlist I ran the playlist codes and then once I ran the code and seen that there were loads of options that came up on the Screen. Option 1 was to add a new song from the playlist, option 2 was to remove a song from the playlist, option 3 was to display the list of songs with play counts, option 4 was to display songs with play count above 4 and option 5 was to quit. To add a new song to the playlist I pressed the number 1 key on to choose the option 1 button to add a new song to the playlist. When I chose the first option the program asked me to enter the song title. Once I have entered the song title the program asked me to enter the artist name of the song, then the program asked me to enter the initial play count and once I have entered the play count then the program said that the song added to the playlist. 
 
-# Test Number 2 - Remove the second song from the playlist and show the evidence of the code to remove a song from the playlist and show the evidence showing the list of the songs which sare in the playlist and the list of the songs in the playlist once the song has been removed.
+# Test Number 2 - Remove the second song from the playlist and show the evidence of the code to remove a song from the playlist and show the evidence showing the list of the songs which are in the playlist and the list of the songs in the playlist once the song has been removed.
 
 Evidence showing the evidence of the code to remove the song from the playlist:
 
@@ -34,6 +33,8 @@ Evidence showing the second song is removed:
 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/d7704b5c-0e9b-4290-87f1-9cc105c92775)
 
+To remove the song from the playlist I chose the second option and then the program asked me for the song number of the song to remove and then i typed the number 2 to remove the second song from the playlist.
+
 # Test Number 3 - Display the songs in the playlist of songs with play count and provide evidence showing the playlist of songs with playlist and the code for displaying the playlist of songs with play count.
 
 Evidence showing the code for displaying the playlist of songs with play count:
@@ -48,6 +49,8 @@ Evidence showing the song playlist with their play count:
 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/e71e54a7-676c-4edc-b212-521fa182fcad)
 
+To display the list of songs with their play count I chose the third option and once I chose the third option the program displayed the list of songs with their play count.
+
 # Test Number 4 - Display the list of songs with play count above 4 and show the picture of the code to display the list of songs with play count above 4 and show the picture showing that the code ha worked.
 
 Evidence of the code to display the list of songs with play count above 4:
@@ -58,5 +61,5 @@ Evidence showing the list of songs with play count above 4:
 
 ![image](https://github.com/ismaeel7771/IO100208332/assets/145754916/64d8996f-ac10-4b50-8da8-e2d562c6bae5)
 
-
+To display the list of songs with play count above 4 I chose the fourth option which is to display songs with play count above 4. Once I chose the 4th option the program showed me the list of songs with play count above 4.
 
